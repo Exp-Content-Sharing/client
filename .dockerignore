@@ -1,0 +1,13 @@
+.git
+.github
+.vscode
+.dart_tool
+.idea
+build/
+ios/
+android/
+linux/
+macos/
+windows/
+test/
+*.md

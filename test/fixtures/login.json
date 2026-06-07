@@ -1,0 +1,4 @@
+{
+  "access_token": "header.eyJzdWIiOiIxMjM0NSIsInVzZXJuYW1lIjoiam9obl9kb2UifQ==.signature",
+  "refresh_token": "fake_refresh_token"
+}
